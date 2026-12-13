@@ -1,0 +1,173 @@
+{
+  "total_students": 500,
+  "dataset_notice": "All metrics are derived from a synthetic 500-student dataset generated for demonstration purposes and do not represent real-world institutional records.",
+  "descriptive_stats": {
+    "Age": {
+      "count": 500.0,
+      "mean": 19.91,
+      "std": 1.67,
+      "min": 17.0,
+      "25%": 19.0,
+      "50%": 20.0,
+      "75%": 21.0,
+      "max": 24.0
+    },
+    "Study_Hours": {
+      "count": 500.0,
+      "mean": 3.89,
+      "std": 1.64,
+      "min": 0.5,
+      "25%": 2.8,
+      "50%": 4.0,
+      "75%": 5.0,
+      "max": 9.2
+    },
+    "Attendance_Percentage": {
+      "count": 500.0,
+      "mean": 80.18,
+      "std": 9.62,
+      "min": 52.5,
+      "25%": 74.0,
+      "50%": 80.2,
+      "75%": 86.5,
+      "max": 100.0
+    },
+    "Assignment_Score": {
+      "count": 500.0,
+      "mean": 65.27,
+      "std": 10.92,
+      "min": 28.0,
+      "25%": 58.08,
+      "50%": 65.3,
+      "75%": 72.12,
+      "max": 98.6
+    },
+    "Internal_Marks": {
+      "count": 500.0,
+      "mean": 62.96,
+      "std": 10.47,
+      "min": 32.2,
+      "25%": 56.45,
+      "50%": 63.3,
+      "75%": 70.12,
+      "max": 92.2
+    },
+    "Final_Marks": {
+      "count": 500.0,
+      "mean": 65.45,
+      "std": 13.51,
+      "min": 23.2,
+      "25%": 56.1,
+      "50%": 65.55,
+      "75%": 75.22,
+      "max": 100.0
+    },
+    "Sleep_Hours": {
+      "count": 500.0,
+      "mean": 6.92,
+      "std": 1.06,
+      "min": 4.0,
+      "25%": 6.2,
+      "50%": 6.9,
+      "75%": 7.6,
+      "max": 9.5
+    }
+  },
+  "correlation_matrix": {
+    "Age": {
+      "Age": 1.0,
+      "Study_Hours": 0.04,
+      "Attendance_Percentage": -0.054,
+      "Assignment_Score": 0.022,
+      "Internal_Marks": 0.067,
+      "Final_Marks": 0.014,
+      "Sleep_Hours": -0.071
+    },
+    "Study_Hours": {
+      "Age": 0.04,
+      "Study_Hours": 1.0,
+      "Attendance_Percentage": 0.31,
+      "Assignment_Score": 0.668,
+      "Internal_Marks": 0.698,
+      "Final_Marks": 0.74,
+      "Sleep_Hours": 0.048
+    },
+    "Attendance_Percentage": {
+      "Age": -0.054,
+      "Study_Hours": 0.31,
+      "Attendance_Percentage": 1.0,
+      "Assignment_Score": 0.386,
+      "Internal_Marks": 0.474,
+      "Final_Marks": 0.588,
+      "Sleep_Hours": 0.007
+    },
+    "Assignment_Score": {
+      "Age": 0.022,
+      "Study_Hours": 0.668,
+      "Attendance_Percentage": 0.386,
+      "Assignment_Score": 1.0,
+      "Internal_Marks": 0.747,
+      "Final_Marks": 0.741,
+      "Sleep_Hours": 0.054
+    },
+    "Internal_Marks": {
+      "Age": 0.067,
+      "Study_Hours": 0.698,
+      "Attendance_Percentage": 0.474,
+      "Assignment_Score": 0.747,
+      "Internal_Marks": 1.0,
+      "Final_Marks": 0.816,
+      "Sleep_Hours": 0.0
+    },
+    "Final_Marks": {
+      "Age": 0.014,
+      "Study_Hours": 0.74,
+      "Attendance_Percentage": 0.588,
+      "Assignment_Score": 0.741,
+      "Internal_Marks": 0.816,
+      "Final_Marks": 1.0,
+      "Sleep_Hours": 0.065
+    },
+    "Sleep_Hours": {
+      "Age": -0.071,
+      "Study_Hours": 0.048,
+      "Attendance_Percentage": 0.007,
+      "Assignment_Score": 0.054,
+      "Internal_Marks": 0.0,
+      "Final_Marks": 0.065,
+      "Sleep_Hours": 1.0
+    }
+  },
+  "category_counts": {
+    "Excellent": 70,
+    "Good": 195,
+    "Average": 171,
+    "Needs Improvement": 64
+  },
+  "category_percentages": {
+    "Excellent": 14.0,
+    "Good": 39.0,
+    "Average": 34.2,
+    "Needs Improvement": 12.8
+  },
+  "gender_summary": {
+    "Female": {
+      "count": 255,
+      "final_marks_mean": 65.81,
+      "final_marks_median": 66.3,
+      "internal_marks_mean": 63.25,
+      "assignment_score_mean": 65.45,
+      "study_hours_mean": 3.98,
+      "attendance_mean": 79.93
+    },
+    "Male": {
+      "count": 245,
+      "final_marks_mean": 65.07,
+      "final_marks_median": 65.3,
+      "internal_marks_mean": 62.66,
+      "assignment_score_mean": 65.09,
+      "study_hours_mean": 3.79,
+      "attendance_mean": 80.45
+    }
+  }
+}

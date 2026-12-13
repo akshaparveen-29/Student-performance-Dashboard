@@ -1,0 +1,32 @@
+{
+  "raw_rows": 510,
+  "cleaned_rows": 500,
+  "exact_duplicates_detected": 10,
+  "student_id_duplicates_removed": 10,
+  "rows_removed_by_deduplication": 10,
+  "total_missing_before": 20,
+  "missing_by_column_before": {
+    "Student_ID": 0,
+    "Gender": 0,
+    "Age": 0,
+    "Study_Hours": 6,
+    "Attendance_Percentage": 3,
+    "Assignment_Score": 5,
+    "Internal_Marks": 5,
+    "Final_Marks": 0,
+    "Sleep_Hours": 1,
+    "Performance_Category": 0
+  },
+  "total_missing_after": 0,
+  "imputation_method": "Column Median Imputation (numeric) / Mode (categorical)",
+  "median_values_used": {
+    "Age": 20.0,
+    "Study_Hours": 4.0,
+    "Attendance_Percentage": 80.2,
+    "Assignment_Score": 65.3,
+    "Internal_Marks": 63.3,
+    "Final_Marks": 65.5,
+    "Sleep_Hours": 6.9
+  },
+  "category_mismatches_reconciled": 0
+}
